@@ -1,0 +1,19 @@
+[request]
+method = "POST"
+path = "/login"
+body = "email=ann%40example.com&password=password1"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+X-Visitor = "ages"
+
+[response]
+status = 302
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+location = "http://site"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"
+x-cookie-xsrftoken = "set Max-Age=7200; expires; path=/; samesite=lax"

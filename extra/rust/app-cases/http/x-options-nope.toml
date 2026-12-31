@@ -1,0 +1,15 @@
+[request]
+method = "OPTIONS"
+path = "/nope"
+
+[request.headers]
+Referer = "SITE/"
+X-Visitor = "e8"
+
+[response]
+status = 404
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

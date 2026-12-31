@@ -1,0 +1,14 @@
+[request]
+method = "GET"
+path = "/robots.txt"
+
+[request.headers]
+Referer = "SITE/"
+X-Visitor = "v1"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "text/plain; charset=UTF-8"

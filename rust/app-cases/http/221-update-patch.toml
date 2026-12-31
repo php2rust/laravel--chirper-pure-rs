@@ -1,0 +1,18 @@
+[request]
+method = "PATCH"
+path = "/chirps/1"
+body = "message=x"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/"
+X-Visitor = "v33"
+
+[response]
+status = 405
+optional_headers = []
+
+[response.headers]
+allow = "PUT, DELETE"
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

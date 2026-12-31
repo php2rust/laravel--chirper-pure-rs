@@ -1,0 +1,18 @@
+[request]
+method = "PUT"
+path = "/login"
+body = ""
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/"
+X-Visitor = "e8"
+
+[response]
+status = 405
+optional_headers = []
+
+[response.headers]
+allow = "GET, HEAD, POST"
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

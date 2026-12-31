@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='http://site/'" />
+
+        <title>Redirecting to http://site/</title>
+    </head>
+    <body>
+        Redirecting to <a href="http://site/">http://site/</a>.
+    </body>
+</html>

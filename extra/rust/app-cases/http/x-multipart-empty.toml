@@ -1,0 +1,27 @@
+[request]
+method = "POST"
+path = "/chirps"
+body = """
+--XX\r
+Content-Disposition: form-data; name="message"\r
+\r
+\r
+--XX--\r
+"""
+
+[request.headers]
+Content-Type = "multipart/form-data; boundary=XX"
+Referer = "SITE/"
+X-Token = "header"
+X-Visitor = "e1"
+
+[response]
+status = 302
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+location = "http://site/login"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"
+x-cookie-xsrftoken = "set Max-Age=7200; expires; path=/; samesite=lax"

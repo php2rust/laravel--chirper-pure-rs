@@ -1,0 +1,17 @@
+[request]
+method = "GET"
+path = "/chirps"
+
+[request.headers]
+Accept = "application/json"
+Referer = "SITE/"
+X-Visitor = "e1"
+
+[response]
+status = 405
+optional_headers = []
+
+[response.headers]
+allow = "POST"
+cache-control = "no-cache, private"
+content-type = "application/json"

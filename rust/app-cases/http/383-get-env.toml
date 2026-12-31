@@ -1,0 +1,13 @@
+[request]
+method = "GET"
+path = "/../.env"
+
+[request.headers]
+X-Visitor = "walker"
+
+[response]
+status = 404
+optional_headers = []
+
+[response.headers]
+content-type = "text/html; charset=UTF-8"

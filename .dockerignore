@@ -1,0 +1,5 @@
+/target
+/rust
+/extra
+*.sqlite*
+.git
