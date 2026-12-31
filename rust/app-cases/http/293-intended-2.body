@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="refresh" content="0;url='http://site/chirps/3/edit'" />
+
+        <title>Redirecting to http://site/chirps/3/edit</title>
+    </head>
+    <body>
+        Redirecting to <a href="http://site/chirps/3/edit">http://site/chirps/3/edit</a>.
+    </body>
+</html>

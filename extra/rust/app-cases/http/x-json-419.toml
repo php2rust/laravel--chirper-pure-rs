@@ -1,0 +1,20 @@
+[request]
+method = "POST"
+path = "/chirps"
+body = "message=x"
+
+[request.headers]
+Accept = "application/json"
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/"
+X-Token = "none"
+X-Visitor = "e1"
+
+[response]
+status = 419
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "application/json"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"

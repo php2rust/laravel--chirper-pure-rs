@@ -1,0 +1,4 @@
+(1, 'Ann', 'long@example.com', None, '$2y$04$', 60, None)
+(2, 'Ann', 'ann@example.com', None, '$2y$04$', 60, None)
+(0, 'integer')
+(1, 'integer')

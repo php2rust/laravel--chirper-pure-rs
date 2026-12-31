@@ -1,0 +1,18 @@
+[request]
+method = "GET"
+path = "/chirps/3/edit"
+
+[request.headers]
+Referer = "SITE/"
+X-Visitor = "v33"
+
+[response]
+status = 302
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+location = "http://site/login"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"
+x-cookie-xsrftoken = "set Max-Age=7200; expires; path=/; samesite=lax"

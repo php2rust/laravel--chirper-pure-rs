@@ -1,0 +1,1 @@
+{"message":"The name field must be a string. (and 3 more errors)","errors":{"name":["The name field must be a string."],"email":["The email field must be a string.","The email field must be a valid email address."],"password":["The password field must be a string."]}}

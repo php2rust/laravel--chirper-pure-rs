@@ -1,0 +1,11 @@
+[request]
+method = "POST"
+path = "/__ages"
+body = ""
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "text/plain"

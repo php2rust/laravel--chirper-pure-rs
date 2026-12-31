@@ -1,0 +1,10 @@
+[request]
+method = "GET"
+path = "/__db"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+content-type = "text/plain"

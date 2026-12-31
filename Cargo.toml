@@ -1,0 +1,15 @@
+[package]
+name = "chirper-pure"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+publish = false
+description = "Chirper (Laravel Bootcamp) in Rust, with the standard library and SQLite only"
+
+[dependencies]
+# The same version and features as all the other Rust versions of Chirper.
+rusqlite = { version = "0.43.0", features = ["bundled", "cache"] }
+
+[lints.rust]
+unsafe_code = "forbid"
+missing_docs = "warn"

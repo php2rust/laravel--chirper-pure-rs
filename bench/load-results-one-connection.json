@@ -1,0 +1,87 @@
+[
+ {
+  "round": 1,
+  "variant": "php",
+  "per_second": 72.3,
+  "pages": 290,
+  "codes": {
+   "200": 290
+  },
+  "errors": {},
+  "p50_ms": 13.4,
+  "p99_ms": 21.9,
+  "idle_mb": 37,
+  "peak_mb": 49,
+  "bytes": 72663,
+  "session_rows": 578,
+  "log_errors": 0
+ },
+ {
+  "round": 1,
+  "variant": "glibc-symfony-rs",
+  "per_second": 528.4,
+  "pages": 2115,
+  "codes": {
+   "200": 2115
+  },
+  "errors": {},
+  "p50_ms": 1.8,
+  "p99_ms": 2.3,
+  "idle_mb": 18,
+  "peak_mb": 24,
+  "bytes": 72532,
+  "session_rows": 0,
+  "log_errors": 0
+ },
+ {
+  "round": 1,
+  "variant": "glibc-laravel-rust",
+  "per_second": 991.6,
+  "pages": 3968,
+  "codes": {
+   "200": 3968
+  },
+  "errors": {},
+  "p50_ms": 1.0,
+  "p99_ms": 1.7,
+  "idle_mb": 24,
+  "peak_mb": 32,
+  "bytes": 72629,
+  "session_rows": 8064,
+  "log_errors": 0
+ },
+ {
+  "round": 1,
+  "variant": "glibc-axum-database",
+  "per_second": 2227.4,
+  "pages": 8913,
+  "codes": {
+   "200": 8913
+  },
+  "errors": {},
+  "p50_ms": 0.4,
+  "p99_ms": 2.0,
+  "idle_mb": 10,
+  "peak_mb": 21,
+  "bytes": 72552,
+  "session_rows": 17688,
+  "log_errors": 0
+ },
+ {
+  "round": 1,
+  "variant": "glibc-pure",
+  "per_second": 3844.5,
+  "pages": 15385,
+  "codes": {
+   "200": 15385
+  },
+  "errors": {},
+  "p50_ms": 0.2,
+  "p99_ms": 1.7,
+  "idle_mb": 3,
+  "peak_mb": 11,
+  "bytes": 72708,
+  "session_rows": 30897,
+  "log_errors": 0
+ }
+]

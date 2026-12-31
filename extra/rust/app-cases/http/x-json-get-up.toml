@@ -1,0 +1,16 @@
+[request]
+method = "GET"
+path = "/up"
+
+[request.headers]
+Accept = "application/json"
+Referer = "SITE/"
+X-Visitor = "e1"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

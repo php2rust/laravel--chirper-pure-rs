@@ -1,0 +1,166 @@
+{"name": "x-reg", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e1", "Referer": "SITE/register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name=Eve&email=eve%40example.com&password=password1&password_confirmation=password1"}
+{"name": "x-reg-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-reg-db", "method": "GET", "path": "/__db"}
+{"name": "x-reg2", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e2", "Referer": "SITE/register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name=Fay&email=fay%40example.com&password=password1&password_confirmation=password1"}
+{"name": "x-reg2-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e2"}}
+{"name": "x-reg2-db", "method": "GET", "path": "/__db"}
+{"name": "x-query-field", "method": "POST", "path": "/chirps?message=from+query", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "a=1"}
+{"name": "x-query-field-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-query-field-db", "method": "GET", "path": "/__db"}
+{"name": "x-query-and-body", "method": "POST", "path": "/chirps?message=q", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=body"}
+{"name": "x-query-and-body-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-query-and-body-db", "method": "GET", "path": "/__db"}
+{"name": "x-multipart", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "multipart/form-data; boundary=XX"}, "body": "--XX\r\nContent-Disposition: form-data; name=\"message\"\r\n\r\n multi\r\npart \r\n--XX--\r\n"}
+{"name": "x-multipart-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-multipart-db", "method": "GET", "path": "/__db"}
+{"name": "x-multipart-empty", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "multipart/form-data; boundary=XX"}, "body": "--XX\r\nContent-Disposition: form-data; name=\"message\"\r\n\r\n\r\n--XX--\r\n"}
+{"name": "x-multipart-empty-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-multipart-empty-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-text", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":\" js \\u00e9 \\ud83d\\ude00 \"}"}
+{"name": "x-json-text-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-text-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-number", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":5}"}
+{"name": "x-json-number-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-number-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-array", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":[\"a\",{\"b\":1}]}"}
+{"name": "x-json-array-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-array-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-null", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":null}"}
+{"name": "x-json-null-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-null-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-bad", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":"}
+{"name": "x-json-bad-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-bad-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-list", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "[\"message\"]"}
+{"name": "x-json-list-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-list-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-bool", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":true}"}
+{"name": "x-json-bool-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-bool-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-space", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"message\":\"   \"}"}
+{"name": "x-json-space-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-space-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-back", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json"}, "body": "{\"message\":7}"}
+{"name": "x-json-back-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-json-back-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-method", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e9", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json"}, "body": "{\"email\":\"eve@example.com\",\"password\":\"password1\"}"}
+{"name": "x-json-method-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e9"}}
+{"name": "x-json-method-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-reg-arrays", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e3", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"name\":[1],\"email\":[\"x\"],\"password\":[\"a\",\"b\"],\"password_confirmation\":\"x\"}"}
+{"name": "x-json-reg-arrays-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e3"}}
+{"name": "x-json-reg-arrays-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-reg-numbers", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e3", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "application/json"}, "body": "{\"name\":12,\"email\":3,\"password\":123456789,\"password_confirmation\":123456789}"}
+{"name": "x-json-reg-numbers-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e3"}}
+{"name": "x-json-reg-numbers-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-reg-two", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e3", "Referer": "SITE/", "X-Token": "header", "Content-Type": "application/json", "Accept": "text/html;q=0.5, application/json"}, "body": "{\"name\":\"\",\"email\":\"x\",\"password\":\"12345678\",\"password_confirmation\":\"12345678\"}"}
+{"name": "x-json-reg-two-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e3"}}
+{"name": "x-json-reg-two-db", "method": "GET", "path": "/__db"}
+{"name": "x-ajax", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Requested-With": "XMLHttpRequest", "Accept": "*/*", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message="}
+{"name": "x-ajax-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-ajax-db", "method": "GET", "path": "/__db"}
+{"name": "x-ajax-html", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Requested-With": "XMLHttpRequest", "Accept": "text/html", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message="}
+{"name": "x-ajax-html-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-ajax-html-db", "method": "GET", "path": "/__db"}
+{"name": "x-vendor-json", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/vnd.api+json", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message="}
+{"name": "x-vendor-json-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-vendor-json-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-get-nope", "method": "GET", "path": "/nope", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-get-405", "method": "GET", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-get-up", "method": "GET", "path": "/up", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-get-storage", "method": "GET", "path": "/storage/x", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-get-unicode", "method": "GET", "path": "/n%C3%A9/x", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-405-login", "method": "PUT", "path": "/login", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-json-405-login-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-405-home", "method": "POST", "path": "/", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-json-405-home-db", "method": "GET", "path": "/__db"}
+{"name": "x-json-guest", "method": "GET", "path": "/login", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json"}}
+{"name": "x-json-419", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Accept": "application/json", "X-Token": "none", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=x"}
+{"name": "x-json-419-db", "method": "GET", "path": "/__db"}
+{"name": "x-login-array-password", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e4", "Referer": "SITE/login", "Content-Type": "application/x-www-form-urlencoded"}, "body": "email=eve%40example.com&password%5B%5D=x"}
+{"name": "x-login-array-password-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e4"}}
+{"name": "x-login-array-password-db", "method": "GET", "path": "/__db"}
+{"name": "x-login-array-password-nobody", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e4", "Referer": "SITE/login", "Content-Type": "application/x-www-form-urlencoded"}, "body": "email=nobody%40example.com&password%5B%5D=x"}
+{"name": "x-login-array-password-nobody-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e4"}}
+{"name": "x-login-array-password-nobody-db", "method": "GET", "path": "/__db"}
+{"name": "x-login-array-email", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e4", "Referer": "SITE/login", "Content-Type": "application/x-www-form-urlencoded"}, "body": "email%5B%5D=eve%40example.com&password=x"}
+{"name": "x-login-array-email-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e4"}}
+{"name": "x-login-array-email-db", "method": "GET", "path": "/__db"}
+{"name": "x-login-page-after", "method": "GET", "path": "/login", "headers": {"X-Visitor": "e4", "Referer": "SITE/"}}
+{"name": "x-login-page-again", "method": "GET", "path": "/login", "headers": {"X-Visitor": "e4", "Referer": "SITE/"}}
+{"name": "x-reg-zero-byte", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e4", "Referer": "SITE/register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name=Z&email=z%40example.com&password=pass%00word1&password_confirmation=pass%00word1"}
+{"name": "x-reg-zero-byte-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e4"}}
+{"name": "x-reg-zero-byte-db", "method": "GET", "path": "/__db"}
+{"name": "x-no-referer", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e5", "X-No-Referer": "1", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name="}
+{"name": "x-no-referer-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e5"}}
+{"name": "x-no-referer-db", "method": "GET", "path": "/__db"}
+{"name": "x-no-referer-visit", "method": "GET", "path": "/register?a=1", "headers": {"X-Visitor": "e5", "Referer": "SITE/"}}
+{"name": "x-foreign-referer", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e5", "Referer": "https://example.org/x?y=1", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name="}
+{"name": "x-foreign-referer-db", "method": "GET", "path": "/__db"}
+{"name": "x-path-referer", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e5", "Referer": "register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name="}
+{"name": "x-path-referer-db", "method": "GET", "path": "/__db"}
+{"name": "x-intended-query", "method": "GET", "path": "/chirps/21/edit?x=1&y=2", "headers": {"X-Visitor": "e6", "Referer": "SITE/"}}
+{"name": "x-intended-query-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e6"}}
+{"name": "x-intended-login", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e6", "Referer": "SITE/login", "Content-Type": "application/x-www-form-urlencoded"}, "body": "email=eve%40example.com&password=password1&remember=on"}
+{"name": "x-intended-login-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e6"}}
+{"name": "x-intended-login-db", "method": "GET", "path": "/__db"}
+{"name": "x-remember-logout", "method": "POST", "path": "/logout", "headers": {"X-Visitor": "e6", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-remember-logout-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e6"}}
+{"name": "x-remember-logout-db", "method": "GET", "path": "/__db"}
+{"name": "x-remember-after-logout", "method": "GET", "path": "/", "headers": {"X-Visitor": "e6", "Referer": "SITE/", "X-Lose-Session": "1"}}
+{"name": "x-intended-post", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=x"}
+{"name": "x-intended-post-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e7"}}
+{"name": "x-intended-post-db", "method": "GET", "path": "/__db"}
+{"name": "x-intended-post-login", "method": "POST", "path": "/login", "headers": {"X-Visitor": "e7", "Referer": "SITE/login", "Content-Type": "application/x-www-form-urlencoded"}, "body": "email=fay%40example.com&password=password1"}
+{"name": "x-intended-post-login-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e7"}}
+{"name": "x-intended-post-login-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-header", "method": "POST", "path": "/chirps/21", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "X-HTTP-Method-Override": "PUT", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=o"}
+{"name": "x-override-header-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e7"}}
+{"name": "x-override-header-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-get", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "_method=GET&message=x"}
+{"name": "x-override-get-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e7"}}
+{"name": "x-override-get-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-patch", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "_method=PATCH&message=x"}
+{"name": "x-override-patch-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-options", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "_method=OPTIONS&message=x"}
+{"name": "x-override-options-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-junk", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "_method=JUNK&message=x"}
+{"name": "x-override-junk-db", "method": "GET", "path": "/__db"}
+{"name": "x-override-query", "method": "POST", "path": "/chirps/99?_method=DELETE", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "a=1"}
+{"name": "x-override-query-db", "method": "GET", "path": "/__db"}
+{"name": "x-head-login", "method": "HEAD", "path": "/login", "headers": {"X-Visitor": "e8", "Referer": "SITE/"}}
+{"name": "x-head-edit", "method": "HEAD", "path": "/chirps/3/edit", "headers": {"X-Visitor": "e8", "Referer": "SITE/"}}
+{"name": "x-put-login", "method": "PUT", "path": "/login", "headers": {"X-Visitor": "e8", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-put-login-db", "method": "GET", "path": "/__db"}
+{"name": "x-delete-up", "method": "DELETE", "path": "/up", "headers": {"X-Visitor": "e8", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-delete-up-db", "method": "GET", "path": "/__db"}
+{"name": "x-post-storage", "method": "POST", "path": "/storage/x", "headers": {"X-Visitor": "e8", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": ""}
+{"name": "x-post-storage-db", "method": "GET", "path": "/__db"}
+{"name": "x-options-nope", "method": "OPTIONS", "path": "/nope", "headers": {"X-Visitor": "e8", "Referer": "SITE/"}}
+{"name": "x-trace", "method": "OPTIONS", "path": "/up", "headers": {"X-Visitor": "e8", "Referer": "SITE/"}}
+{"name": "x-fail", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message="}
+{"name": "x-fail-db", "method": "GET", "path": "/__db"}
+{"name": "x-fail-nope", "method": "GET", "path": "/nope", "headers": {"X-Visitor": "e7", "Referer": "SITE/"}}
+{"name": "x-fail-shown", "method": "GET", "path": "/", "headers": {"X-Visitor": "e7", "Referer": "SITE/"}}
+{"name": "x-fail-gone", "method": "GET", "path": "/", "headers": {"X-Visitor": "e7", "Referer": "SITE/"}}
+{"name": "x-fail2", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e7", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message="}
+{"name": "x-fail2-db", "method": "GET", "path": "/__db"}
+{"name": "x-fail2-redirect", "method": "GET", "path": "/login", "headers": {"X-Visitor": "e7", "Referer": "SITE/"}}
+{"name": "x-fail2-shown", "method": "GET", "path": "/", "headers": {"X-Visitor": "e7", "Referer": "SITE/"}}
+{"name": "x-long-edit", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=mine"}
+{"name": "x-long-edit-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-long-edit-db", "method": "GET", "path": "/__db"}
+{"name": "x-long-edit2", "method": "PUT", "path": "/chirps/9998", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=mine"}
+{"name": "x-long-edit2-db", "method": "GET", "path": "/__db"}
+{"name": "x-dots", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message.x=a&message=b"}
+{"name": "x-dots-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e1"}}
+{"name": "x-dots-db", "method": "GET", "path": "/__db"}
+{"name": "x-names", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message%5Ba%5D%5Bb%5D=a"}
+{"name": "x-names-db", "method": "GET", "path": "/__db"}
+{"name": "x-names-shown", "method": "GET", "path": "/", "headers": {"X-Visitor": "e1", "Referer": "SITE/"}}
+{"name": "x-bad-utf8", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=a%FFb"}
+{"name": "x-bad-utf8-db", "method": "GET", "path": "/__db"}
+{"name": "x-email-comment", "method": "POST", "path": "/register", "headers": {"X-Visitor": "e5", "Referer": "SITE/register", "Content-Type": "application/x-www-form-urlencoded"}, "body": "name=C&email=c(x)%40example.com&password=password1&password_confirmation=password1"}
+{"name": "x-email-comment-follow", "method": "GET", "path": "/__follow", "headers": {"X-Visitor": "e5"}}
+{"name": "x-email-comment-db", "method": "GET", "path": "/__db"}
+{"name": "x-plus-csrf", "method": "POST", "path": "/chirps", "headers": {"X-Visitor": "e1", "Referer": "SITE/", "X-Token": "none", "Content-Type": "application/x-www-form-urlencoded"}, "body": "message=x&_token%5B%5D=1"}
+{"name": "x-plus-csrf-db", "method": "GET", "path": "/__db"}

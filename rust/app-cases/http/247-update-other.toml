@@ -1,0 +1,19 @@
+[request]
+method = "PUT"
+path = "/chirps/1"
+body = "message=h"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/"
+X-Visitor = "v39"
+
+[response]
+status = 403
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"
+x-cookie-xsrftoken = "set Max-Age=7200; expires; path=/; samesite=lax"

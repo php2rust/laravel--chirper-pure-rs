@@ -1,0 +1,15 @@
+[request]
+method = "GET"
+path = "/chirps/1"
+
+[request.headers]
+X-Visitor = "walker"
+
+[response]
+status = 405
+optional_headers = []
+
+[response.headers]
+allow = "PUT, DELETE"
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

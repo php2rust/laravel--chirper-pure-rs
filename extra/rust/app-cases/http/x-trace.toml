@@ -1,0 +1,16 @@
+[request]
+method = "OPTIONS"
+path = "/up"
+
+[request.headers]
+Referer = "SITE/"
+X-Visitor = "e8"
+
+[response]
+status = 200
+optional_headers = []
+
+[response.headers]
+allow = "GET,HEAD"
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"

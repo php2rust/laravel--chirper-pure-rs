@@ -1,0 +1,19 @@
+[request]
+method = "POST"
+path = "/chirps"
+body = "message=x&_token%5B%5D=1"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/"
+X-Token = "none"
+X-Visitor = "e1"
+
+[response]
+status = 419
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"

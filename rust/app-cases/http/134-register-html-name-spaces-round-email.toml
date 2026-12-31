@@ -1,0 +1,20 @@
+[request]
+method = "POST"
+path = "/register"
+body = "name=++%3Cb%3EBob%3C%2Fb%3E+%26+%22Co%22+&email=++bob%40example.com+&password=password1&password_confirmation=password1"
+
+[request.headers]
+Content-Type = "application/x-www-form-urlencoded"
+Referer = "SITE/register"
+X-Visitor = "v36"
+
+[response]
+status = 302
+optional_headers = []
+
+[response.headers]
+cache-control = "no-cache, private"
+content-type = "text/html; charset=utf-8"
+location = "http://site"
+x-cookie-laravelsession = "set Max-Age=7200; expires; httponly; path=/; samesite=lax"
+x-cookie-xsrftoken = "set Max-Age=7200; expires; path=/; samesite=lax"
