@@ -1,6 +1,5 @@
-# Build: one static program (glibc), with the templates in it.
+# Build: one static program (glibc), with the templates in it. The image has a C compiler for SQLite.
 FROM rust:1.101.0-slim-trixie AS build
-RUN apt-get update && apt-get install -y --no-install-recommends gcc libc6-dev
 WORKDIR /app
 COPY rust-toolchain.toml Cargo.toml Cargo.lock schema.sql ./
 COPY src src
